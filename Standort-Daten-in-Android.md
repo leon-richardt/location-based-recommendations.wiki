@@ -16,4 +16,4 @@ Die Standort-Daten werden von einem [`FusedLocationProviderClient`](https://deve
 
 [Android Developers Guide zu Permissions](https://developer.android.com/guide/topics/permissions/overview)
 
-[Dokumentation zum FusedLocationProvider](https://developers.google.com/android/reference/com/google/android/gms/location/FusedLocationProviderClient)
+[Dokumentation zum `FusedLocationProvider`](https://developers.google.com/android/reference/com/google/android/gms/location/FusedLocationProviderClient)
