@@ -1,0 +1,1 @@
+Die Datenbank "lbr" läuft auf Pieth und kann über "www.nuttercode.de:8080" administriert werden. Hierzu haben die Contributros named-User mit editierenden Rechten.
