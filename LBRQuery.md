@@ -1,0 +1,1 @@
+Eine LBRQuery überträgt die ClientConfiguration der App an den LBRServer. Dessen Antwort beinhaltet eine Collection passender ScoredEvents.
