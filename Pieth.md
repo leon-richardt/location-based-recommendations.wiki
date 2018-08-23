@@ -1,0 +1,1 @@
+Pieth ist ein Raspberrypi Model 1B. Seine Hostnamen sind "www.nuttercode.de" und "lbr.nuttercode.de". Er ist auf den Ports 8080 (phpMyAdmin) und 5445 (LBRServer) erreichbar.
