@@ -1,1 +1,1 @@
-Pieth ist ein Raspberrypi Model 1B. Seine fqdn (fully qualified domain name) sind "www.nuttercode.de" und "lbr.nuttercode.de". Er ist auf den Ports 8080 (phpMyAdmin), 3306 (MySQL/MariaDB) und 5445 (LBRServer) erreichbar.
+Pieth ist ein Raspberrypi Model 1B. Seine fqdn (fully qualified domain name) sind "www.nuttercode.de" (Web) und "lbr.nuttercode.de" (LBR und DB). Er ist auf den Ports 8080 (phpMyAdmin), 3306 (MySQL/MariaDB) und 5445 (LBRServer) erreichbar.
