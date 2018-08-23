@@ -1,1 +1,1 @@
-Die Datenbank "lbr" läuft auf Pieth und kann über "www.nuttercode.de:8080" administriert werden. Hierzu haben die Contributros named-User mit editierenden Rechten. Die Datenbank ist nicht aus dem Internet erreichbar.
+Die Datenbank "lbr" läuft auf Pieth und kann über "www.nuttercode.de:8080" administriert werden. Hierzu haben die Contributros named-User mit editierenden Rechten. Aus dem Internet ist die DB über "lbr.nuttercode.de:3306" erreichbar
