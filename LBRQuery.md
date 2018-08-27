@@ -1,1 +1,0 @@
-Eine LBRQuery überträgt die ClientConfiguration der App an den LBRServer. Dessen Antwort beinhaltet eine Collection passender ScoredEvents. Ein Beispiel findet sich in "de.nuttercode.androidprojectss2018.example.LBRQueryExample".
