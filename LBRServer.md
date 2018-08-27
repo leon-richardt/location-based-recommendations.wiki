@@ -1,2 +1,2 @@
 Der LBRServer ist unter lbr.nuttercode.de via TCP/IP auf Port 5445 erreichbar. Zur Abfrage von Daten können die Klassen wie in [Query am LBRServer](https://github.com/leon-richardt/location-based-recommendations/wiki/Query-am-LBRServer) beschrieben benutzt werden.
-Physikalisch läuft "de.nuttercode.androidprojectss2018.test.LBRServerTest" als "LBRServer.jar" auf [https://github.com/leon-richardt/location-based-recommendations/wiki/Pieth](Pieth).
+Physikalisch läuft "de.nuttercode.androidprojectss2018.test.LBRServerTest" als "LBRServer.jar" auf [Pieth](https://github.com/leon-richardt/location-based-recommendations/wiki/Pieth).
