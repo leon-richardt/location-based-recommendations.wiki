@@ -1,9 +1,1 @@
-Eine LBRQuery überträgt die ClientConfiguration der App an den LBRServer. Dessen Antwort beinhaltet eine Collection passender ScoredEvents. Eine LBRQuery kann folgendermaßen genutzt werden:
-`
-LBRQuery lbrQuery = new LBRQuery(clientConfiguration);
-// blocking until result returns or timeout
-QueryResultSummary<ScoredEvent> resultSummary = lbrQuery.run();
-if( resultSummary.getResultState() == QueryResultState.OK ) {
-// use foreach loop on resultSummary or user resultSummary.getAll() to process received data
-}
-`
+Eine LBRQuery überträgt die ClientConfiguration der App an den LBRServer. Dessen Antwort beinhaltet eine Collection passender ScoredEvents. Ein Beispiel findet sich in "de.nuttercode.androidprojectss2018.example.LBRQueryExample".
