@@ -1,1 +1,3 @@
 Das Interface zwischen einem LBRClient und dem LBRServer läuft über Queries. Eine Query überträgt sich selbst an den [LBRServer](https://github.com/leon-richardt/location-based-recommendations/wiki/LBRServer). Dessen Antwort beinhaltet eine Collection zur Query passender Elemente. Es gibt TagQuery (gibt alle Tags zurück) und LBRQuery (gibt ScoredEvent im konfigurierten Radius zurück). Beispiele befinden sich in "de.nuttercode.androidprojectss2018.example.LBRQueryExample" und "de.nuttercode.androidprojectss2018.example.TagQueryExample".
+
+Die Queries können in [Stores](https://github.com/leon-richardt/location-based-recommendations/wiki/Store) gekapselt werden.
